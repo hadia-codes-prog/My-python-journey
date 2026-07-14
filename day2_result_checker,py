@@ -1,0 +1,8 @@
+marks = 75:
+if marks >= 75:
+    print("Welldone you got A grade🌟")
+elif marks >= 50:
+    print("Good you passed👍")
+else:
+    print("Fail try again💪")
+  
